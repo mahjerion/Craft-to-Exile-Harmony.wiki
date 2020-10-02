@@ -1,0 +1,20 @@
+_Note: for any launcher you will need a valid Mojang Minecraft account. I will provide no support for cracked launchers._
+
+## Installing with Twitch App
+1. Download and install the [Twitch App here](https://www.twitch.tv/downloads/).
+1. Upon starting the Twitch App, you will need to log in with a valid Twitch account.
+1. Once you're logged in, you will see some tabs at the top - select 'Mods' then 'Minecraft'.
+![](https://assets.help.twitch.tv/article/img/2764216-02.png)
+1. Click 'Browse Modpacks' and search for Craft to Exile [Harmony].
+1. Click it to bring up the overview page and click 'Install'.
+1. You will find your modpacks in Mods > Minecraft.
+1. Press 'Play' to launch the game!
+
+## Installing with MultiMC
+1. Download and install [MultiMC here](https://multimc.org/).
+1. Head to the files tab of Craft to Exile [Harmony] on CurseForge [here](https://www.curseforge.com/minecraft/modpacks/crafttoexileharmony/files). ![multimc](https://i.imgur.com/IzG0tO6.png)
+1. Click on the main file and **download** (don't install) it. You should end up with a zip file.
+1. Open MultiMC, and if you haven't already, select the language and Java (ensure you're using 64-bit) location. Also set your RAM usage here (recommended max of about 4 GB).
+1. Click 'Add Instance' in the top left, and then Import from zip on the left. Select your zip file you downloaded from CurseForge.
+1. Launch the pack from the right side bar and it should prompt you to add your Minecraft account (log in).
+1. Launch the game!
