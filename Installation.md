@@ -1,5 +1,8 @@
 _Note: for any launcher you will need a valid Mojang Minecraft account. I will provide no support for cracked launchers._
 
+I recommend the pasting the following arguments into your launcher:
+> -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
+
 ## Installing with Twitch App
 1. Download and install the [Twitch App here](https://www.twitch.tv/downloads/).
 1. Upon starting the Twitch App, you will need to log in with a valid Twitch account.
