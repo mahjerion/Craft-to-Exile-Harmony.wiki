@@ -10,6 +10,15 @@ _Note: for any launcher you will need a valid Mojang Minecraft account. I will p
 1. You will find your modpacks in Mods > Minecraft.
 1. Press 'Play' to launch the game!
 
+## Installing with GD Launcher
+1. Download and install [GD Launcher here](https://gdevs.io/).
+1. Upon starting the launcher, you will be asked to log into your Minecraft account. GD Launcher also ensures that you have the correct version of Java and allocates an appropriate (4 GB) amount of RAM by default.
+1. Click the '+' button in the bottom left to add a new instance.
+1. Click 'Twitch' at the top of the window and search for Craft to Exile.
+1. Download the latest version. GD Launcher will automatically set everything up for you.
+1. After that, just click on the pack and you're ready to play!
+![](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructionsfixed.png)
+
 ## Installing with MultiMC
 1. Download and install [MultiMC here](https://multimc.org/).
 1. Head to the files tab of Craft to Exile [Harmony] on CurseForge [here](https://www.curseforge.com/minecraft/modpacks/crafttoexileharmony/files). ![multimc](https://i.imgur.com/IzG0tO6.png)
