@@ -3,3 +3,6 @@
 
 **Where can I contact you if I need help or suggestions?**
 > Drop by my [Discord](https://discord.gg/cJS6ZHs) if you want to contact me!
+
+**Is it possible to reset my stats/skills/ascendancy?**
+> Yes, you can reset stats and skills via reset potions, and your ascendancy via the Orb of Ascendancy (orb of origins). The potions are craftable, and the orb is obtainable via the quest book.
