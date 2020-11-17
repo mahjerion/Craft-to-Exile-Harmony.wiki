@@ -12,13 +12,13 @@
 * [Crafting Equipment](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Crafting-Equipment)
 * [Bosses](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Bosses)
 
-### Age of Exile
-* [Equipment](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Equipment)
-* [Skill Tree](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Skill-Tree)
-* [Materials](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Materials)
-* [Currency](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Currency)
-* [Runes](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Runes)
-* [Stations](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Stations)
+### Age of Exile (WIP)
+* [Equipment]
+* [Skill Tree]
+* [Materials]
+* [Currency]
+* [Runes]
+* [Stations]
 
 ### Dimensions
 * [Overworld](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Overworld)
