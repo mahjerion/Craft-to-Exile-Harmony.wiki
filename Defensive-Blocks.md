@@ -1,0 +1,1 @@
+Trap Expansion is a mod that introduces various traps to defend your base. This traps are indiscriminate - they will attack you too so be careful! You can craft redstone powered traps or just regular spike traps.
