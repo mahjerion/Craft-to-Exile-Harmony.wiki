@@ -27,5 +27,6 @@
 * [The End](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/The-End)
 
 ### Technology
+* [Storage](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Storage)
 * [Fabric Furnaces](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Fabric-Furnaces)
 * [Defensive Blocks](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Defensive-Blocks)
