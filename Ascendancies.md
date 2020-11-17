@@ -4,7 +4,7 @@ Currently, there are 9 available ascendancies.
 
 | Ascendancy | Description | Difficulty |
 | ---------- | ----------- | ---------- |
-| Ascendant | Basically the same as vanilla with some improved resource gathering abilities. | Very Easy
+| Ascendant | Basically the same as vanilla with some improved resource gathering abilities. | Vanilla
 | Champion | Deal some additional damage and is more proficient with a shield. | Easy
 | Guardian | Can store items in a specialized inventory that are retained upon death. Is also proficient with a shield. | Easy
 | Berserker | Moves faster and deals additional damage, at the cost of draining hunger at a quicker rate. Also cannot use a shield. | Moderate
