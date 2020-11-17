@@ -1,5 +1,5 @@
 ![overworld_banner1](https://i.imgur.com/pGuwfML.png?1)
-## Level 1 - 50
+## Level 1 - 50 (Tier 0)
 
 The Overworld is where you will start your adventure in Craft to Exile [Harmony]. It contains many unique structures from mods such as Repurposed Structures, Mo' Structures, and Dark Dungeons. You can also rarely find Waystones scattered across the dimension.
 
