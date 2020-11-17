@@ -1,0 +1,1 @@
+Currently, there are 2 main options for storage. Iron chests and Dank storage. I'll fill out this wiki page at a later date, but just know that they are both progression-based storage mods.
