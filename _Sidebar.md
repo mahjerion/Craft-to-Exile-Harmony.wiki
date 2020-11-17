@@ -3,6 +3,7 @@
 ### Installation & Support
 * [Installation](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Installation)
 * [FAQ/Tech Support](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/FAQ-Tech-Support)
+* [OptiFine](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/OptiFine)
 * [Known Issues](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Known-Issues)
 
 ### Starting Out
