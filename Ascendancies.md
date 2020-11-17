@@ -1,6 +1,6 @@
 Ascendancies are reworked [Origins](https://www.curseforge.com/minecraft/mc-mods/origins) that provide the player with some more intrinsic changes to their playstyle. These are mostly flavorful and pay homage to Path of Exile's system. The more difficult ascendancies tend to have more downsides or more drastically alter gameplay (at a cost).
 
-Currently, there are 9 available ascendancies.
+Currently, there are 8 available ascendancies.
 
 | Ascendancy | Description | Difficulty |
 | ---------- | ----------- | ---------- |
