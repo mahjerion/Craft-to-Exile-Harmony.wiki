@@ -4,7 +4,7 @@
 
 ***
 
-Fabric furnaces are basically iron furnaces. They are upgradable furnaces that become more quicker (but not necessarily more efficient) with fuel as they are upgraded! Start with the fabric furnace and make your way up to the ethereal furnace!
+[Fabric Furnaces](https://www.curseforge.com/minecraft/mc-mods/fabric-furnaces) is basically the same as the mod [Iron Furnaces](https://www.curseforge.com/minecraft/mc-mods/iron-furnaces-fabric). They are upgradable furnaces that become more quicker (but not necessarily more efficient) with fuel as they are upgraded! Start with the Fabric Furnace and make your way up to the Ethereal Furnace!
 
 | Furnace Type | Speed Modifier | Fuel Modifier | Duplication Chance |
 | ------------ | -------------- | ------------- | ------------------ |
