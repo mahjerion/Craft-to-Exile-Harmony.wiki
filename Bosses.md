@@ -5,7 +5,7 @@
 </p>
 
 ### Spawn Location
-The Corrupted Golem must be summoned. Place 'iron blocks' in a T with 3 'bone blocks' on top - this is similar to how you summon the Wither.
+The Corrupted Golem must be summoned. The Corrupted Golem is spawned by placing 4 blocks of iron in a T shape, and putting 3 'bone blocks' on top of the three upper blocks. The last block placed must be one of the three blocks of bone. This process is similar to summoning the Wither.
 
 ## Fire Golem
 
@@ -19,7 +19,7 @@ You can find Fire Golems atop randomly generating towers in the [Overworld](http
 </p>
 
 ### Spawn Location
-The Wither must be summoned. The wither is spawned by placing 4 blocks of Soul Sand and/or Soul Soil in a T shape, and putting 3 wither skeleton skulls on top of the three upper blocks. The last block placed must be one of the three skulls.
+The Wither must be summoned. The Wither is spawned by placing 4 blocks of Soul Sand and/or Soul Soil in a T shape, and putting 3 wither skeleton skulls on top of the three upper blocks. The last block placed must be one of the three skulls.
 
 ## Blackstone Golem
 
