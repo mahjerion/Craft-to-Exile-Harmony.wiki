@@ -11,6 +11,7 @@
 * [Ascendancies](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Ascendancies)
 * [Crafting Equipment](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Crafting-Equipment)
 * [Bosses](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Bosses)
+* [Teleport Methods](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Teleport-Methods)
 
 ### Age of Exile (WIP)
 * [Equipment]
