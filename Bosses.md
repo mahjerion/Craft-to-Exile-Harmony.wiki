@@ -1,5 +1,9 @@
 ## Corrupted Golem
 
+<p align="center">
+<img width=15% height=15% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gameplay/golem.png">
+</p>
+
 ### Spawn Location
 The Corrupted Golem must be summoned. Place 'iron blocks' in a T with 3 'bone blocks' on top - this is similar to how you summon the Wither.
 
