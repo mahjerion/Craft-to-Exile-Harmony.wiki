@@ -30,3 +30,4 @@
 * [Storage](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Storage)
 * [Fabric Furnaces](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Fabric-Furnaces)
 * [Defensive Blocks](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Defensive-Blocks)
+* [Getting Started With Art of Alchemy](https://github.com/CumulusMC/Art-of-Alchemy/wiki)
