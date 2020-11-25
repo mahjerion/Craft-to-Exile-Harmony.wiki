@@ -10,7 +10,7 @@ You can find Fire Golems atop randomly generating towers in the [Overworld](http
 </p>
 
 ### Spawn Location
-The Corrupted Golem must be summoned. The Corrupted Golem is spawned by placing 4 blocks of iron in a T shape, and putting 3 'bone blocks' on top of the three upper blocks. The last block placed must be one of the three blocks of bone. This process is similar to summoning the Wither.
+The Corrupted Golem must be summoned. The Corrupted Golem is spawned by placing 4 Iron Blocks a T shape, and putting 3 Bone Blocks on top of the three upper blocks. The last block placed must be one of the three blocks of bone. This process is similar to summoning the Wither.
 
 ## Wither (Level 25+)
 
@@ -19,7 +19,7 @@ The Corrupted Golem must be summoned. The Corrupted Golem is spawned by placing 
 </p>
 
 ### Spawn Location
-The Wither must be summoned. The Wither is spawned by placing 4 blocks of Soul Sand and/or Soul Soil in a T shape, and putting 3 wither skeleton skulls on top of the three upper blocks. The last block placed must be one of the three skulls.
+The Wither must be summoned. The Wither is spawned by placing 4 blocks of Soul Sand and/or Soul Soil in a T shape, and putting 3 Wither Skeleton Skulls on top of the three upper blocks. The last block placed must be one of the three skulls.
 
 ## Blackstone Golem (Level 25+)
 
@@ -28,7 +28,7 @@ The Wither must be summoned. The Wither is spawned by placing 4 blocks of Soul S
 </p>
 
 ### Spawn Location
-The Blackstone Golem must be summoned. Get 4 'gilded blackstone shards' by bartering with piglins or find them in the nether bastions. Then build 4 'chiseled polished blackstone holder' by putting 'chiseled polished blackstone' into a stone cutter. Next, blackstone blocks in a 9x9 square, and place a blockstone holder outside the square in the center of each edge. Lastly, place the shards into the holders to summon the boss.
+The Blackstone Golem must be summoned. Get 4 Gilded Blackstone Shards by bartering with piglins or find them in the nether bastions. Then build 4 Chiseled Polished Blackstone Holder by putting Chiseled Polished Blackstone into a stone cutter. Next, arrange blackstone blocks in a 9x9 square, and place a blockstone holder outside the square in the center of each edge. Lastly, place the shards into the holders to summon the boss.
 
 ## Ender Dragon (Level 40+)
 
