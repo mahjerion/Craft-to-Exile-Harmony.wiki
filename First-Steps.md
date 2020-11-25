@@ -1,6 +1,6 @@
 Generally, Craft to Exile [Harmony] is very similar to vanilla Minecraft.
 1. Punch trees for wood.
-1. Craft a crafting table to complete the first quest and obtain some beginner equipment.
+1. Craft a Crafting Table to complete the first quest and obtain some beginner equipment.
 1. Establish a base.
 1. Follow the quest book or do whatever you want!
 
