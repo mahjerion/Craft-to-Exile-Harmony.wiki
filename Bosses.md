@@ -1,4 +1,9 @@
-## Corrupted Golem
+## Fire Golem (Level 1+)
+
+### Spawn Location
+You can find Fire Golems atop randomly generating towers in the [Overworld](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Overworld).
+
+## Corrupted Golem (Level 10+)
 
 <p align="center">
 <img width=15% height=15% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gameplay/golem.png">
@@ -7,12 +12,7 @@
 ### Spawn Location
 The Corrupted Golem must be summoned. The Corrupted Golem is spawned by placing 4 blocks of iron in a T shape, and putting 3 'bone blocks' on top of the three upper blocks. The last block placed must be one of the three blocks of bone. This process is similar to summoning the Wither.
 
-## Fire Golem
-
-### Spawn Location
-You can find Fire Golems atop randomly generating towers in the [Overworld](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Overworld).
-
-## Wither
+## Wither (Level 25+)
 
 <p align="center">
 <img width=20% height=20% src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/aa/Wither.png/revision/latest/scale-to-width-down/250?cb=20191229161710">
@@ -21,7 +21,7 @@ You can find Fire Golems atop randomly generating towers in the [Overworld](http
 ### Spawn Location
 The Wither must be summoned. The Wither is spawned by placing 4 blocks of Soul Sand and/or Soul Soil in a T shape, and putting 3 wither skeleton skulls on top of the three upper blocks. The last block placed must be one of the three skulls.
 
-## Blackstone Golem
+## Blackstone Golem (Level 25+)
 
 <p align="center">
 <img width=20% height=20% src="https://i.imgur.com/bKGZ5uZ.png">
@@ -30,7 +30,7 @@ The Wither must be summoned. The Wither is spawned by placing 4 blocks of Soul S
 ### Spawn Location
 The Blackstone Golem must be summoned. Get 4 'gilded blackstone shards' by bartering with piglins or find them in the nether bastions. Then build 4 'chiseled polished blackstone holder' by putting 'chiseled polished blackstone' into a stone cutter. Next, blackstone blocks in a 9x9 square, and place a blockstone holder outside the square in the center of each edge. Lastly, place the shards into the holders to summon the boss.
 
-## Ender Dragon
+## Ender Dragon (Level 40+)
 
 <p align="center">
 <img width=20% height=20% src="https://static.wikia.nocookie.net/minecraft/images/5/5a/Ender_Dragon.png/revision/latest?cb=20191024013821">
