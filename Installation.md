@@ -10,35 +10,39 @@ _Note: for any launcher you will need a valid Mojang Minecraft account. I will p
 1. Click 'Twitch' at the top of the window and search for Craft to Exile.
 1. Download the latest version. GDLauncher will automatically set everything up for you.
 1. After that, just click on the pack and you're ready to play!
-![](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructionsfixed.png)
+<p align="center">
+<img width=25% height=25% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructionsfixed.png">
+</p>
 
 ## Installing with CurseForge
 The CurseForge desktop app is relatively new program on the Overwolf platform. This will be replacing the old Twitch App.
 1. Download and install [CurseForge here](https://curseforge.overwolf.com/).
 1. Upon starting CurseForge, you will see a number of games. Click 'Minecraft'.
-![](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstallation.png)
 1. Choose where you want to save your instances and press 'continue'.
 1. 'Browse Modpacks' and search "Craft to Exile". You will see the Craft to Exile modpacks. Press 'install' for whichever version you prefer.
-![](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstallation2.png)
 1. You can now go back to 'My Modpacks' to view the packs you have installed. This is also where you will be launching the game from.
 1. Press 'Play' to launch the game!
 1. The first time you launch the modpack, CurseForge will install all the necessary components for you, then will ask you to log into your Minecraft account.
+<p align="center"><img width=30% height=30% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstallation.png"></p>
+<p align="center"><img width=30% height=30% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstrallation2.png"></p>
 
 ## Installing with MultiMC
+
 1. Download and install [MultiMC here](https://multimc.org/).
-1. Head to the files tab of Craft to Exile [Harmony] on CurseForge [here](https://www.curseforge.com/minecraft/modpacks/crafttoexileharmony/files). ![multimc](https://i.imgur.com/IzG0tO6.png)
+1. Head to the files tab of Craft to Exile [Harmony] on CurseForge [here](https://www.curseforge.com/minecraft/modpacks/crafttoexileharmony/files).
 1. Click on the main file and **download** (don't install) it. You should end up with a zip file.
 1. Open MultiMC, and if you haven't already, select the language and Java (ensure you're using 64-bit) location. Also set your RAM usage here (recommended max of about 4 GB).
 1. Click 'Add Instance' in the top left, and then Import from zip on the left. Select your zip file you downloaded from CurseForge.
 1. Launch the pack from the right side bar and it should prompt you to add your Minecraft account (log in).
 1. Launch the game!
+<p align="center"><img width=30% height=30% src="https://i.imgur.com/IzG0tO6.png"></p>
 
 ## Installing with Twitch App (No Longer Supported!)
 1. Download and install the [Twitch App here](https://www.twitch.tv/downloads/).
 1. Upon starting the Twitch App, you will need to log in with a valid Twitch account.
 1. Once you're logged in, you will see some tabs at the top - select 'Mods' then 'Minecraft'.
-![](https://assets.help.twitch.tv/article/img/2764216-02.png)
 1. Click 'Browse Modpacks' and search for Craft to Exile [Harmony].
 1. Click it to bring up the overview page and click 'Install'.
 1. You will find your modpacks in Mods > Minecraft.
 1. Press 'Play' to launch the game!
+<p align="center"><img width=30% height=30% src="https://assets.help.twitch.tv/article/img/2764216-02.png"></p>
