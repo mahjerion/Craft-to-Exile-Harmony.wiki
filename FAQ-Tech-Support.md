@@ -8,7 +8,7 @@
 > Delete your .jumploader folder and re-run the game. The modpack runs on Fabric, but due to technical limitations of launchers is unable to actually launch via Fabric. Jumploader is a mod that tricks Forge into downloading Fabric and running the latest version of Fabric. You just need to redo this process and deleting the folder does that.
 
 **Is it possible to reset my stats/skills/ascendancy?**
-> Yes, you can reset stats and skills via reset potions, and your ascendancy via the Orb of Ascendancy (orb of origins). The potions are craftable, and the orb is obtainable via the quest book.
+> Yes, you can reset stats and skills via reset potions, and your ascendancy via the Orb of Ascendancy (formerly known as the Orb of Origins). The potions are craftable, and the orb is obtainable via the quest book.
 
 **My ascendancy (Origins) power disappeared (probably after dying)! How do I get it back?**
 > It's a [known issue](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Known-Issues). Relog or re-toggle to fix.
