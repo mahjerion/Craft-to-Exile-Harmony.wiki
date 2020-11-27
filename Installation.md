@@ -11,7 +11,7 @@ _Note: for any launcher you will need a valid Mojang Minecraft account. I will p
 1. Download the latest version. GDLauncher will automatically set everything up for you.
 1. After that, just click on the pack and you're ready to play!
 <p align="center">
-<img width=25% height=25% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructionsfixed.png">
+<img width=35% height=35% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructionsfixed.png">
 </p>
 
 ## Installing with CurseForge
@@ -23,8 +23,8 @@ The CurseForge desktop app is relatively new program on the Overwolf platform. T
 1. You can now go back to 'My Modpacks' to view the packs you have installed. This is also where you will be launching the game from.
 1. Press 'Play' to launch the game!
 1. The first time you launch the modpack, CurseForge will install all the necessary components for you, then will ask you to log into your Minecraft account.
-<p align="center"><img width=30% height=30% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstallation.png"></p>
-<p align="center"><img width=30% height=30% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstrallation2.png"></p>
+<p align="center"><img width=30% height=35% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstallation.png"></p>
+<p align="center"><img width=30% height=35% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/cfinstrallation2.png"></p>
 
 ## Installing with MultiMC
 
@@ -35,7 +35,7 @@ The CurseForge desktop app is relatively new program on the Overwolf platform. T
 1. Click 'Add Instance' in the top left, and then Import from zip on the left. Select your zip file you downloaded from CurseForge.
 1. Launch the pack from the right side bar and it should prompt you to add your Minecraft account (log in).
 1. Launch the game!
-<p align="center"><img width=30% height=30% src="https://i.imgur.com/IzG0tO6.png"></p>
+<p align="center"><img width=35% height=35% src="https://i.imgur.com/IzG0tO6.png"></p>
 
 ## Installing with Twitch App (No Longer Supported!)
 1. Download and install the [Twitch App here](https://www.twitch.tv/downloads/).
@@ -45,4 +45,4 @@ The CurseForge desktop app is relatively new program on the Overwolf platform. T
 1. Click it to bring up the overview page and click 'Install'.
 1. You will find your modpacks in Mods > Minecraft.
 1. Press 'Play' to launch the game!
-<p align="center"><img width=30% height=30% src="https://assets.help.twitch.tv/article/img/2764216-02.png"></p>
+<p align="center"><img width=35% height=35% src="https://assets.help.twitch.tv/article/img/2764216-02.png"></p>
