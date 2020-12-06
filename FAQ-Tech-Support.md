@@ -1,6 +1,9 @@
 **The modpack isn't installing properly, it's missing mod(s) when using the Twitch App.**
 > Honestly, just use [GDLauncher](https://gdevs.io/) or [MultiMC](https://multimc.org/) and save yourself the headache. Check the [installation page](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Installation) for details on how to set it up. Otherwise, if you're really set on Twitch then reinstall the pack and try again.
 
+**Why do I keep getting "incomplete set of tags received from server" when trying to join my server?**
+> This usually happens when the client and server are not on the same version. Make sure to update your client and server to the same version!
+
 **My quests keep resetting, is there a reason why?**
 > Chances are you're playing on LAN. LAN straight up doesn't work with the quest mod. Instead, you should host a dedicated server on your PC (files found on [CurseForge](https://www.curseforge.com/minecraft/modpacks/crafttoexileharmony/files)), and connect to it locally. It's functionally the same thing.
 
