@@ -6,5 +6,9 @@ There is no reason to play with OptiFine if you're playing without shaders. Fabr
 
 ## OptiFine
 
-1. Remove the following mods from the mods folder: **Crimson Moon** and **Trap Expansion**.
+1. Remove the following mods from the mods folder: **Lithium** and **Lamb Dynamic Lights**.
 1. Use the latest version of [OptiFabric](https://www.curseforge.com/minecraft/mc-mods/optifabric) with [OptiFine 1.16.2 HD U G5](https://optifine.net/adloadx?f=OptiFine_1.16.2_HD_U_G5.jar).
+
+## Canvas Renderer (Shader Alternative)
+
+[Canvas Renderer](https://www.curseforge.com/minecraft/mc-mods/canvas-renderer) is a Fabric mod that enables built-in shaders. You won't be able to choose from popular shaderpacks like Sildur's, but you will still have that juicy aesthetic. Canvas should also be compatible with most client-side "aesthetic" mods such as Lamb Dynamic Lights. In fact, it's possible to put together a collection of mods that is functionally the same as OptiFine in Fabric without using OptiFine!
