@@ -12,3 +12,5 @@ There is no reason to play with OptiFine if you're playing without shaders. Fabr
 ## Canvas Renderer (Shader Alternative)
 
 [Canvas Renderer](https://www.curseforge.com/minecraft/mc-mods/canvas-renderer) is a Fabric mod that enables built-in shaders. You won't be able to choose from popular shaderpacks like Sildur's, but you will still have that juicy aesthetic. Canvas should also be compatible with most client-side "aesthetic" mods such as Lamb Dynamic Lights. In fact, it's possible to put together a collection of mods that is functionally the same as OptiFine in Fabric without using OptiFine!
+
+I also recommend using [this resource pack](https://www.curseforge.com/minecraft/texture-packs/more-canvas-compat) with Canvas.
