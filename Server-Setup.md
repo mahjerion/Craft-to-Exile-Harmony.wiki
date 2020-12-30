@@ -6,6 +6,8 @@ For those of you who would like to play with your friends, I recommend hosting a
 
 If you're looking to purchase a high-quality server, I recommend [Akliz](https://www.akliz.net/crafttoexile). Using my [affiliate link](https://www.akliz.net/crafttoexile), you can save 20% on your first month, and support me at the same time!
 
+_Note: I recommend at least 3 GBs for your server if you're playing with a small group of friends._
+
 ## Hosting A Server On Your PC
 Hosting a server on your PC is easy! I've set it up to be mostly plug and play.
 1. Download the [server files](https://www.curseforge.com/minecraft/modpacks/crafttoexileharmony/files).
