@@ -8,11 +8,13 @@ If you're looking to purchase a high-quality server, I recommend [Akliz](https:/
 
 _Note: I recommend at least 3 GBs for your server if you're playing with a small group of friends._
 
+### There is a temporary issue with the server files on CurseForge. When downloading the latest server files, you will need to get them from [Discord](https://discord.com/invite/cJS6ZHs)!
+
 ## Hosting A Server On Your PC
 Hosting a server on your PC is easy! I've set it up to be mostly plug and play.
 1. Download the [server files](https://www.curseforge.com/minecraft/modpacks/crafttoexileharmony/files).
 1. Extract the contents of the server files into a folder.
-1. If you're on Windows, run the 'start server.bat'. If you're on Linux or Mac, you can either create an .sh or .command file to run similar commands as the .bat (recommended), or you can run the 'forge-1.15.2-31.2.47.jar' (not recommended). For more instructions on how to create an .sh or .command file, see [here](https://docs.spongepowered.org/5.1.0/en/server/getting-started/launch-script.html). I recommend using the arguments included in the .bat file.
+1. If you're on Windows, run the 'start server.bat'. If you're on Linux or Mac, you can either create an .sh or .command file to run similar commands as the .bat (recommended), or you can run the 'fabric-server-launch.jar' (not recommended). For more instructions on how to create an .sh or .command file, see [here](https://docs.spongepowered.org/5.1.0/en/server/getting-started/launch-script.html). I recommend using the arguments included in the .bat file.
 1. If you're having any trouble after following these instructions, check the [FAQ](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/FAQ-Tech-Support). If you're still having trouble, come to [Discord](https://discord.com/invite/cJS6ZHs)!
 
 ## Hosting A Server Through [Akliz](https://www.akliz.net/crafttoexile)/Other Server Hosting Company
