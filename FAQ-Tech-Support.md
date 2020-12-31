@@ -7,6 +7,9 @@
 **My quests keep resetting, is there a reason why?**
 > Chances are you're playing on LAN. LAN straight up doesn't work with the quest mod. Instead, you should host a dedicated server on your PC (files found on [CurseForge](https://www.curseforge.com/minecraft/modpacks/crafttoexileharmony/files)), and connect to it locally. It's functionally the same thing.
 
+**How do I enable party experience share/team buffs?**
+> You need to use vanilla teams. You can see how [here](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/First-Steps).
+
 **I recently updated, why am I getting a "mod requires fabricloader @ [>=0.XX.X]"?**
 > Delete your .jumploader folder and re-run the game. The modpack runs on Fabric, but due to technical limitations of launchers is unable to actually launch via Fabric. Jumploader is a mod that tricks Forge into downloading Fabric and running the latest version of Fabric. You just need to redo this process and deleting the folder does that.
 
