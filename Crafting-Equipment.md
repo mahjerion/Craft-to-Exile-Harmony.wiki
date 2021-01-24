@@ -7,6 +7,38 @@ _Note: only non-stone equipment from iron onwards can be salvaged!_
 ***
 
 ### Weapons (Level Ranges)
+* golden*# 0-50
+* wooden* 0-5 *0-5
+* stone* 0-15 *5-15
+* iron*# 0-15 *10-20 #10-20
+* diamond*# 5-15 *15-25 #15-25
+* pendorite 10-20
+* netherite*# 15-25 *25-50 #20-35
+* nether ruby 15-25
+* cincinnasite 20-30
+* cincinnasite_X_diamond 25-35
+* end stone 25-35
+* terminite# 30-40 #30-45
+* tungsten 30-40
+* endorium 35-45
+* aeternium# 40-50 #40-50
+
+\* - Spear,
+\# - Hammer
 
 ### Armour (Level Ranges)
 
+* golden 0-50 ANY
+* leather 0-15 (leather)
+* iron 0-15 (plate)
+* ametrine 0-15 (cloth)
+* diamond 10-25 ANY
+* netherite 15-30 (leather)
+* cincinnasite 15-30 (plate)
+* nether_ruby 15-30 (cloth)
+* gilded netherite 25-35 ANY
+* dragon scale 30-40 ANY
+* terminite 35-45 (leather)
+* tungsten 35-45 (cloth)
+* aeternium 35-45 (plate)
+* crystalite 40-50 ANY
