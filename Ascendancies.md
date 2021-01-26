@@ -12,3 +12,7 @@ Currently, there are 8 available ascendancies.
 | Pathfinder| These vegetarians are quick on their feet and are proficient with taming animals. | Moderate
 | Assassin | Can hide themselves to deal additional damage, but are relatively fragile. | Difficult
 | Elementalist | Can swim quickly and deal additional damage while burning. These fragile beings are also immune to poison and hunger. | Difficult
+
+***
+
+![ascendancies](https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gameplay/harmony/Ascendancies_split.png)
