@@ -7,7 +7,7 @@ Repair gear that has Age of Exile stats here.
 
 With each click of the Repair Item button, one repair material will be consumed, no longer functioning once the gear is fully repaired. 
 
-***
+<br>
 
 ## ![salvaging](https://github.com/mahjerion/Craft-to-Exile-Dissonance-Server/blob/master/images/gameplay/harmony/stations/salvaging.png)  Salvaging Station
 
@@ -16,7 +16,7 @@ Here you can salvage Age of Exile gear.  In return you get Salvaged Dust, used t
 1. The left area holds the items being salvaged (input).
 2. The right area holds the obtained dust (output).
 
-***
+<br>
 
 ## ![modify](https://github.com/mahjerion/Craft-to-Exile-Dissonance-Server/blob/master/images/gameplay/harmony/stations/modify.png)  Gear Modify Station
 
@@ -27,7 +27,7 @@ Here you can modify gear with [currencies](https://github.com/mahjerion/Craft-to
 
 Each modification you make will increase the instability of the equipment.  Instability increases the chances of sealing that equipment when you modify it, requiring the use of a Crystal of Purification to modify it any further.
 
-***
+<br>
 
 ## ![socket](https://github.com/mahjerion/Craft-to-Exile-Dissonance-Server/blob/master/images/gameplay/harmony/stations/socketing.png)  Socketing Station
 
