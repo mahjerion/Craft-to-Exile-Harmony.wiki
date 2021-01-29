@@ -16,7 +16,7 @@
 * [Claims (Flan)](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Claims)
 
 ### Age of Exile (WIP)
-* [Equipment]
+* [Equipment](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Equipment)
 * [Skill Tree]
 * [Materials]
 * [Currency](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Currency)
