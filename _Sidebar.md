@@ -19,7 +19,7 @@
 * [Equipment]
 * [Skill Tree]
 * [Materials]
-* [Currency]
+* [Currency](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Currency)
 * [Runes](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Runes)
 * [Stations](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Stations)
 
