@@ -20,7 +20,7 @@
 * [Skill Tree]
 * [Materials]
 * [Currency]
-* [Runes]
+* [Runes](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Runes)
 * [Stations](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Stations)
 
 ### Dimensions
