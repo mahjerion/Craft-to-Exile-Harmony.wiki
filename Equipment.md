@@ -1,6 +1,6 @@
-Craft to Exile [Harmony] adds many different weapon types that have unique properties. Note that any weapon without the **Mine and Slash** attributes will do next to no damage. Please find an appropriate weapon before adventuring.
+Craft to Exile [Harmony] adds many different weapon types that have unique properties. Note that any weapon without the **Age of Exile** attributes will do next to no damage at higher levels. Please find an appropriate weapon before adventuring.
 
-Furthermore, it is possible to enchant weapons and armor, but combat-based enchantments such as *Power* and *Sharpness* will not have any effect. A popular enchantment, however, is *Unbreaking*!
+Furthermore, it is possible to enchant weapons and armor, but combat-based enchantments such as *Power* and *Sharpness* will have less effect at higher levels. A popular enchantment, however, is *Unbreaking*!
 
 Brief explanation of different defense options: magic shield acts as an additional health pool but does not reduce damage. Armor reduces damage by a percentage based on your amount of armor, your level, and the enemy level. For example, at level 10 with 1000 armor against level 10 mobs, I might reduce 75% damage, but at level 20 with 1000 armor against level 20 mobs, I'll only reduce 40% damage. The same goes for dodge rating, but instead of reducing damage you have a chance to dodge the attack.
 
