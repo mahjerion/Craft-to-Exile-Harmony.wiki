@@ -1,4 +1,4 @@
-Currencies in Craft to Exile [Harmony] are used to augment your weapons and armor inside the [gear modify station](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Stations). Affixes and sockets can be added.  Various stats can be re-rolled. Some currencies even allow you to change the rarity of an item.
+Currencies in Craft to Exile [Harmony] are used to augment your weapons and armor inside the [Gear Modify Station](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Stations). Affixes and sockets can be added.  Various stats can be re-rolled. Some currencies even allow you to change the rarity of an item.
 
 Using these currencies comes at a cost though, as every currency will increase the instability of the equipment it is used on. Instability increases the chance your equipment will be sealed when used in the equipment modify station. Once sealed, a Crystal of Purification must be used to unseal the item so that it may be modified further.
 
