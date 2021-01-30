@@ -1,4 +1,5 @@
 _Note: for any launcher you will need a valid Mojang Minecraft account. I will provide no support for cracked launchers._
+_Note 2: for [Harmony], you do not need to "install Fabric". Jumploader is a mod bundled with the modpack that will install and run Fabric for you.
 
 ### I highly recommend the pasting the following arguments into your launcher:
 > -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
