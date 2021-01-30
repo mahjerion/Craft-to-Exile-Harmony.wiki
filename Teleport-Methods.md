@@ -4,7 +4,7 @@ _Note: with the exception of Waystones, all teleportation methods are not cross-
 
 Waystones are naturally generating blocks in villages that can also be crafted. At the cost of an Ender Pearl, you can teleport from one waystone to another!
 
-Teleport Scroll - Consumable scroll that teleports you to a waystone.
+Teleport Scroll - Consumable scroll that discovers the waystone the scroll was linked to.
 
 Pocket Wormholes - A reusable item that teleports you to a waystone.
 
