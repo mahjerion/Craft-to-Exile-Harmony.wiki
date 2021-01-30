@@ -14,6 +14,7 @@
 * [Bosses](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Bosses)
 * [Teleport Methods](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Teleport-Methods)
 * [Claims (Flan)](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Claims)
+* [Go Fish](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Go-Fish)
 
 ### Age of Exile
 * [Equipment](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Equipment)
