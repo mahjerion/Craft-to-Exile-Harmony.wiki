@@ -15,10 +15,10 @@
 * [Teleport Methods](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Teleport-Methods)
 * [Claims (Flan)](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Claims)
 
-### Age of Exile (WIP)
+### Age of Exile
 * [Equipment](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Equipment)
 * [Skill Tree]
-* [Materials]
+* [Materials](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Materials)
 * [Currency](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Currency)
 * [Runes](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Runes)
 * [Stations](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Stations)
