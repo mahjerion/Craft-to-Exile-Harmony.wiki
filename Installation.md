@@ -17,6 +17,13 @@ _Also, **experimentally**, and if you know how, you can change your launcher to 
 <img width=50% height=50% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructionsfixed.png">
 </p>
 
+### Optional Steps: Changing from the Pre-Bundled Java 8 to Java 11
+1. Download and install AdoptOpenJDK 11 [here](https://adoptopenjdk.net/). Make sure you have JDK 11 and not 15. The default installation is fine.
+1. Click on settings (gear icon, top right), and select 'Java'.
+1. Click 'Run Java Setup again' and select 'Manual Setup'.
+1. Locate and select your **java.exe** (not **javaw.exe**) that you just installed. Make sure it's JDK 11 and not 8 or 15! It will probably be here: _C:\Program Files\AdoptOpenJDK\jdk-11.X.XX.X-hotspot\bin_
+1. That's it! Also be sure to apply the custom arguments in the same Java settings page on your launcher. The arguments can be found at the top of this installation page, and the Java Custom Arguments box can be found at the bottom of the launcher Java settings page.
+
 ## Installing with CurseForge
 The CurseForge desktop app is relatively new program on the Overwolf platform. This will be replacing the old Twitch App.
 1. Download and install [CurseForge here](https://curseforge.overwolf.com/).
@@ -39,13 +46,3 @@ The CurseForge desktop app is relatively new program on the Overwolf platform. T
 1. Launch the pack from the right side bar and it should prompt you to add your Minecraft account (log in).
 1. Launch the game!
 <p align="center"><img width=50% height=50% src="https://i.imgur.com/IzG0tO6.png"></p>
-
-## Installing with Twitch App (No Longer Supported!)
-1. Download and install the [Twitch App here](https://www.twitch.tv/downloads/).
-1. Upon starting the Twitch App, you will need to log in with a valid Twitch account.
-1. Once you're logged in, you will see some tabs at the top - select 'Mods' then 'Minecraft'.
-1. Click 'Browse Modpacks' and search for Craft to Exile [Harmony].
-1. Click it to bring up the overview page and click 'Install'.
-1. You will find your modpacks in Mods > Minecraft.
-1. Press 'Play' to launch the game!
-<p align="center"><img width=50% height=50% src="https://assets.help.twitch.tv/article/img/2764216-02.png"></p>
