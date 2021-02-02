@@ -4,6 +4,8 @@ _Note 2: for [Harmony], you do not need to "install Fabric". Jumploader is a mod
 ### I highly recommend the pasting the following arguments into your launcher:
 > -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
 
+_Also, **experimentally**, and if you know how, you can change your launcher to use Java 11 instead of 8. This version of Minecraft is fully compatible with Java 11 and you will see great performance improvements. Note that this does not really work with the CurseForge launcher at the moment because they will continue to overwrite your Java settings._
+
 ## Installing with GDLauncher
 1. Download and install [GDLauncher here](https://gdevs.io/).
 1. Upon starting the launcher, you will be asked to log into your Minecraft account. GDLauncher also ensures that you have the correct version of Java and allocates an appropriate (4 GB) amount of RAM by default.
