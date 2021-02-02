@@ -16,8 +16,8 @@
 **Is it possible to reset my stats/skills/ascendancy?**
 > Yes, you can reset stats and skills via reset potions, and your ascendancy via the Orb of Ascendancy (formerly known as the Orb of Origins). The potions are craftable, and the orb is obtainable via the quest book.
 
-**My ascendancy (Origins) power disappeared (probably after dying)! How do I get it back?**
-> It's a [known issue](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Known-Issues). Relog or re-toggle to fix.
+**How do I continue a Cursed Spawner that no longer functions?**
+> You can't. You probably left the area or you died, it's a [known issue](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Known-Issues).
 
 **Where can I contact you if I need help or suggestions?**
 > Drop by my [Discord](https://discord.gg/cJS6ZHs) if you want to contact me!
