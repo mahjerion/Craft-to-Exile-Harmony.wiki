@@ -1,7 +1,7 @@
 _Note: for any launcher you will need a valid Mojang Minecraft account. I will provide no support for cracked launchers._
 _Note 2: for [Harmony], you do not need to "install Fabric". Jumploader is a mod bundled with the modpack that will install and run Fabric for you.
 
-### I highly recommend the pasting the following arguments into your launcher:
+### I highly recommend the pasting the following arguments into your launcher, after the default args that come with your launcher, if any (make sure there are spaces between each argument):
 > -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
 
 _Also, **experimentally**, and if you know how, you can change your launcher to use Java 11 instead of 8. This version of Minecraft is fully compatible with Java 11 and you will see great performance improvements. Note that this does not really work with the CurseForge launcher at the moment because they will continue to overwrite your Java settings. You can download AdoptOpenJDK 11 [here](https://adoptopenjdk.net/)_
