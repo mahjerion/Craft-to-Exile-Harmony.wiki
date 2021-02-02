@@ -4,8 +4,6 @@ _Note 2: for [Harmony], you do not need to "install Fabric". Jumploader is a mod
 ### I highly recommend the pasting the following arguments into your launcher, after the default args that come with your launcher, if any (make sure there are spaces between each argument):
 > -XX:+UseG1GC -Dsun.rmi.dgc.server.gcInterval=2147483646 -XX:+UnlockExperimentalVMOptions -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
 
-_Also, **experimentally**, and if you know how, you can change your launcher to use Java 11 instead of 8. This version of Minecraft is fully compatible with Java 11 and you will see great performance improvements. Note that this does not really work with the CurseForge launcher at the moment because they will continue to overwrite your Java settings. You can download AdoptOpenJDK 11 [here](https://adoptopenjdk.net/)._
-
 ## Installing with GDLauncher
 1. Download and install [GDLauncher here](https://gdevs.io/).
 1. Upon starting the launcher, you will be asked to log into your Minecraft account. GDLauncher also ensures that you have the correct version of Java and allocates an appropriate (4 GB) amount of RAM by default.
@@ -16,13 +14,6 @@ _Also, **experimentally**, and if you know how, you can change your launcher to 
 <p align="center">
 <img width=50% height=50% src="https://raw.githubusercontent.com/mahjerion/Craft-to-Exile-Dissonance-Server/master/images/gdinstallinstructionsfixed.png">
 </p>
-
-### Optional Steps: Changing from the Pre-Bundled Java 8 to Java 11
-1. Download and install AdoptOpenJDK 11 [here](https://adoptopenjdk.net/). Make sure you have JDK 11 and not 15. The default installation is fine.
-1. Click on settings (gear icon, top right), and select 'Java'.
-1. Click 'Run Java Setup again' and select 'Manual Setup'.
-1. Locate and select your **java.exe** (not **javaw.exe**) that you just installed. Make sure it's JDK 11 and not 8 or 15! It will probably be here: _C:\Program Files\AdoptOpenJDK\jdk-11.X.XX.X-hotspot\bin_
-1. That's it! Also be sure to apply the custom arguments in the same Java settings page on your launcher. The arguments can be found at the top of this installation page, and the Java Custom Arguments box can be found at the bottom of the launcher Java settings page.
 
 ## Installing with CurseForge
 The CurseForge desktop app is relatively new program on the Overwolf platform. This will be replacing the old Twitch App.
