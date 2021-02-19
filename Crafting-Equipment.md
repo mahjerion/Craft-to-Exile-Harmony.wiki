@@ -42,5 +42,5 @@ _Note: only non-stone equipment from iron onwards can be salvaged!_
 * terminite 35-45 (leather)
 * tungsten 35-45 (plate)
 * thallasium 35-45 (cloth)
-* aeternium 35-45 ANY
+* aeternium 40-50 ANY
 * crystalite 45-50 ANY
