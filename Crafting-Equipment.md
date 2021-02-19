@@ -21,6 +21,7 @@ _Note: only non-stone equipment from iron onwards can be salvaged!_
 * terminite# 30-40 #30-45
 * tungsten 30-40
 * endorium 35-45
+* thallasium# 35-45 #35-45
 * aeternium# 40-50 #40-50
 
 \* - Spear,
@@ -40,5 +41,6 @@ _Note: only non-stone equipment from iron onwards can be salvaged!_
 * dragon scale 30-40 ANY
 * terminite 35-45 (leather)
 * tungsten 35-45 (plate)
-* aeternium 35-45 (cloth)
+* thallasium 35-45 (cloth)
+* aeternium 35-45 ANY
 * crystalite 45-50 ANY
