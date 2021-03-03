@@ -6,7 +6,7 @@ There is no reason to play with OptiFine if you're playing without shaders. Fabr
 
 ## OptiFine (Shaders)
 
-1. Remove the following mods from the mods folder: **Crimson Moon**, **Lithium** and **Lamb Dynamic Lights**. Yes, you will need to remove Crimson Moon as it relies on the Satin API. So I really don't recommend this. Use Canvas for shaders or Sodium for performance.
+1. Remove the following mods from the mods folder: **Crimson Moon**, **Blur**, **Lithium**, and **Lamb Dynamic Lights**. Yes, you will need to remove Crimson Moon as it relies on the Satin API. So I really don't recommend this. Use Canvas for shaders or Sodium for performance.
 1. Use the latest version of [OptiFabric](https://www.curseforge.com/minecraft/mc-mods/optifabric) with [OptiFine 1.16.2 HD U G5](https://optifine.net/adloadx?f=OptiFine_1.16.2_HD_U_G5.jar).
 
 ## Canvas Renderer (Shader Alternative)
