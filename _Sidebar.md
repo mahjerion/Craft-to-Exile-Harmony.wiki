@@ -25,7 +25,7 @@
 * [Stations](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Stations)
 
 ### Dimensions
-* [Overworld](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Overworld)
+* [Overworld/Biomes](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Overworld)
 * [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/The-Bumblezone)
 * [Nether](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Nether)
 * [The End](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/The-End)
