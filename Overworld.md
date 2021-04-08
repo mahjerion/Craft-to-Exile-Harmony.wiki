@@ -9,3 +9,5 @@ Mobs in the Overworld (and in fact, all dimensions) scale to your level. In the 
 
 Between exploring dungeons, setting up camp, mining for ores, completing Overworld quests, and defeating bosses, there is a lot to do in the Overworld before moving onto other dimensions such as [The Bumblezone](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/The-Bumblezone) and the [Nether](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Nether)!
 
+## Biome List (Images)
+Thanks to Lard Casseltone and **Power Up Corner** for their hard work in compiling a full list of images containing every biome! See the list [here](https://imgur.com/a/JFHdd3x)!
