@@ -9,7 +9,7 @@
 
 ### Starting Out
 * [First Steps](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/First-Steps)
-* [Ascendancies](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Ascendancies)
+* [Ascendancies (Origins)](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Ascendancies)
 * [Crafting Equipment](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Crafting-Equipment)
 * [Bosses](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Bosses)
 * [Teleport Methods](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Teleport-Methods)
