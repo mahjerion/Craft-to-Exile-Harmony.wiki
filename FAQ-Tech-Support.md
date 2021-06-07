@@ -1,6 +1,9 @@
 **The modpack isn't installing properly, it's missing mod(s) when using the CurseForge App.**
 > Honestly, just use [GDLauncher](https://gdevs.io/) or [MultiMC](https://multimc.org/) and save yourself the headache. Check the [installation page](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Installation) for details on how to set it up. Otherwise, if you're really set on CurseForge then reinstall the pack and try again.
 
+**I can't enter the Nether/End, why?**
+> You need to reset your level.dat. You can take the level seed of your world in level.dat using something like NBTExplorer, then make a new world using that seed. Take the level.dat of the new world and overwrite the one in your old world. Ta-da!
+
 **Why do I keep getting "incomplete set of tags received from server" when trying to join my server?**
 > This usually happens when the client and server are not on the same version. Make sure to update your client and server to the same version! Also, you can try reinstalling the modpack.
 
