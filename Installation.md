@@ -1,4 +1,5 @@
 _Note: for any launcher you will need a valid Mojang Minecraft account. I will provide no support for cracked launchers._
+
 _Note 2: for [Harmony], you do not need to "install Fabric". Jumploader is a mod bundled with the modpack that will install and run Fabric for you._
 
 ### I highly recommend the pasting the following arguments into your launcher, after the default args that come with your launcher, if any (make sure there are spaces between each argument):
