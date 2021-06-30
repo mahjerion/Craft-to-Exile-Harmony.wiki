@@ -4,7 +4,7 @@
 * [Installation](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Installation)
 * [Server Setup](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Server-Setup)
 * [FAQ/Tech Support](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/FAQ-Tech-Support)
-* [OptiFine/Shaders](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/OptiFine-Shaders)
+* [OptiFine & Shaders](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/OptiFine-&-Shaders)
 * [Known Issues](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Known-Issues)
 
 ### Starting Out
