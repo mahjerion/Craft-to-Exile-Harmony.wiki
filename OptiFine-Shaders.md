@@ -1,10 +1,10 @@
 OptiFine is **not** officially supported by Craft to Exile [Harmony]. However, members of the community have worked hard to find working versions. It'd be wasteful to not share them here! _USE AT YOUR OWN RISK!_
 
-## Iris/Sodium
+## Iris/Sodium (Performance + Shaders)
 
 There is no reason to play with OptiFine with the advent of Iris Shaders. Fabric has [Iris Shaders](https://www.curseforge.com/minecraft/mc-mods/irisshaders) which includes a custom build of Sodium and has built-in compatibility for popular shaders such as Sildur's, SEUS, and BSL, which are for OptiFine! If you're _really_ keen on using OptiFine (maybe for a specific shader?), look below.
 
-## OptiFine (Shaders)
+## OptiFine (Performance + Shaders)
 
 1. Remove the following mods from the mods folder: **Crimson Moon**, **Blur**, **Lithium**, and **Lamb Dynamic Lights**. Yes, you will need to remove Crimson Moon as it relies on the Satin API. So I really don't recommend this. Use Canvas for shaders or Sodium for performance.
 1. Use the latest version of [OptiFabric](https://www.curseforge.com/minecraft/mc-mods/optifabric) with [OptiFine 1.16.2 HD U G5](https://optifine.net/adloadx?f=OptiFine_1.16.2_HD_U_G5.jar).
