@@ -1,6 +1,6 @@
-OptiFine is **not** officially supported by Craft to Exile [Harmony]. However, members of the community have worked hard to find working versions. It'd be wasteful to not share them here! _USE AT YOUR OWN RISK!_
+OptiFine is **not** officially supported by Craft to Exile [Harmony] and it is 100% recommended to use Iris Shaders over OptiFine. However, members of the community have worked hard to find working versions. It'd be wasteful to not share them here! _USE AT YOUR OWN RISK!_
 
-## Iris/Sodium (Performance + Shaders)
+## Iris Shaders/Sodium (Performance + Shaders)
 
 There is no reason to play with OptiFine with the advent of Iris Shaders. Fabric has [Iris Shaders](https://www.curseforge.com/minecraft/mc-mods/irisshaders) which includes a custom build of Sodium and has built-in compatibility for popular shaders such as Sildur's, SEUS, and BSL, which are for OptiFine! If you're _really_ keen on using OptiFine (maybe for a specific shader?), look below.
 
