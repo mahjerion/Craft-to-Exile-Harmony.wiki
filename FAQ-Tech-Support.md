@@ -1,3 +1,6 @@
+**\*NEW\* Why is my world crashing upon creation?**
+> Creating a new singleplayer world often results in a crash. To resolve this issue, go into your modpack folder, then your saves folder, then find the new world you just created. Delete the "hqm" folder, then boot up the modpack and try joining the world again. This should fix it.
+
 **The modpack isn't installing properly, it's missing mod(s) when using the CurseForge App.**
 > Honestly, just use [GDLauncher](https://gdevs.io/) or [MultiMC](https://multimc.org/) and save yourself the headache. Check the [installation page](https://github.com/mahjerion/Craft-to-Exile-Harmony/wiki/Installation) for details on how to set it up. Otherwise, if you're really set on CurseForge then reinstall the pack and try again.
 
