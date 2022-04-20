@@ -10,6 +10,9 @@
 **Why do I keep getting "incomplete set of tags received from server" when trying to join my server?**
 > This usually happens when the client and server are not on the same version. Make sure to update your client and server to the same version! Also, you can try reinstalling the modpack.
 
+**I'm in a team with my friend, but I can't seem to heal them?**
+> Healing between allies is not working. There is no known fix at the moment.
+
 **My quests keep resetting, is there a reason why?**
 > Chances are you're playing on LAN. LAN straight up doesn't work with the quest mod. Instead, you should host a dedicated server on your PC (files found on [CurseForge](https://www.curseforge.com/minecraft/modpacks/crafttoexileharmony/files)), and connect to it locally. It's functionally the same thing.
 
